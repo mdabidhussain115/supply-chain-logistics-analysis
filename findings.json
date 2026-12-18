@@ -1,0 +1,872 @@
+{
+  "rows_total": 180519,
+  "unique_orders": 65752,
+  "date_min": "2015-01-01",
+  "date_max": "2018-01-31",
+  "late_lines": 98977,
+  "late_rate_pct_all": 54.83,
+  "late_rate_pct_delivered": 57.29,
+  "on_time_pct": 17.84,
+  "advance_pct": 23.04,
+  "canceled_pct": 4.3,
+  "avg_delay_days_late": 1.62,
+  "median_delay_days_late": 1.0,
+  "max_delay_days": 4,
+  "avg_days_real": 3.5,
+  "avg_days_scheduled": 2.93,
+  "total_sales": 36784735.01,
+  "late_sales": 20126395.27,
+  "late_sales_share_pct": 54.71,
+  "total_profit": 3966902.97,
+  "late_profit": 2140051.68,
+  "late_profit_share_pct": 53.95,
+  "avg_profit_late": 21.62,
+  "avg_profit_on_time": 22.71,
+  "avg_profit_advance": 22.49,
+  "avg_sales_late": 203.34,
+  "avg_sales_on_time": 204.06,
+  "loss_making_pct_late": 18.74,
+  "loss_making_pct_on_time": 18.54,
+  "by_shipping_mode": {
+    "First Class": {
+      "order_lines": 27814.0,
+      "late_lines": 26513.0,
+      "avg_delay": 1.0,
+      "sales": 5674369.76,
+      "profit": 643121.92,
+      "late_rate_pct": 95.32
+    },
+    "Second Class": {
+      "order_lines": 35216.0,
+      "late_lines": 26987.0,
+      "avg_delay": 1.99,
+      "sales": 7145444.82,
+      "profit": 750308.17,
+      "late_rate_pct": 76.63
+    },
+    "Same Day": {
+      "order_lines": 9737.0,
+      "late_lines": 4454.0,
+      "avg_delay": 0.48,
+      "sales": 1942528.56,
+      "profit": 203018.43,
+      "late_rate_pct": 45.74
+    },
+    "Standard Class": {
+      "order_lines": 107752.0,
+      "late_lines": 41023.0,
+      "avg_delay": -0.0,
+      "sales": 22022391.88,
+      "profit": 2370454.45,
+      "late_rate_pct": 38.07
+    }
+  },
+  "by_category": {
+    "Accessories": {
+      "order_lines": 1780.0,
+      "late_lines": 1014.0,
+      "avg_delay": 0.59,
+      "sales": 133671.51,
+      "profit": 16643.52,
+      "late_rate_pct": 56.97
+    },
+    "Golf Gloves": {
+      "order_lines": 1070.0,
+      "late_lines": 602.0,
+      "avg_delay": 0.62,
+      "sales": 116695.39,
+      "profit": 12975.49,
+      "late_rate_pct": 56.26
+    },
+    "Electronics": {
+      "order_lines": 3156.0,
+      "late_lines": 1770.0,
+      "avg_delay": 0.57,
+      "sales": 371034.64,
+      "profit": 40891.38,
+      "late_rate_pct": 56.08
+    },
+    "Girls' Apparel": {
+      "order_lines": 1201.0,
+      "late_lines": 664.0,
+      "avg_delay": 0.59,
+      "sales": 151706.2,
+      "profit": 17288.57,
+      "late_rate_pct": 55.29
+    },
+    "Shop By Sport": {
+      "order_lines": 10984.0,
+      "late_lines": 6058.0,
+      "avg_delay": 0.58,
+      "sales": 1309522.04,
+      "profit": 129813.96,
+      "late_rate_pct": 55.15
+    },
+    "Cleats": {
+      "order_lines": 24551.0,
+      "late_lines": 13496.0,
+      "avg_delay": 0.58,
+      "sales": 4431942.78,
+      "profit": 494636.92,
+      "late_rate_pct": 54.97
+    },
+    "Fishing": {
+      "order_lines": 17325.0,
+      "late_lines": 9516.0,
+      "avg_delay": 0.56,
+      "sales": 6929653.69,
+      "profit": 756220.77,
+      "late_rate_pct": 54.93
+    },
+    "Water Sports": {
+      "order_lines": 15540.0,
+      "late_lines": 8517.0,
+      "avg_delay": 0.57,
+      "sales": 3113844.68,
+      "profit": 325146.96,
+      "late_rate_pct": 54.81
+    },
+    "Indoor/Outdoor Games": {
+      "order_lines": 19298.0,
+      "late_lines": 10565.0,
+      "avg_delay": 0.56,
+      "sales": 2888993.91,
+      "profit": 318451.43,
+      "late_rate_pct": 54.75
+    },
+    "Golf Balls": {
+      "order_lines": 1475.0,
+      "late_lines": 805.0,
+      "avg_delay": 0.55,
+      "sales": 77098.16,
+      "profit": 8342.67,
+      "late_rate_pct": 54.58
+    },
+    "Women's Apparel": {
+      "order_lines": 21035.0,
+      "late_lines": 11476.0,
+      "avg_delay": 0.56,
+      "sales": 3147800.0,
+      "profit": 350421.03,
+      "late_rate_pct": 54.56
+    },
+    "Camping & Hiking": {
+      "order_lines": 13729.0,
+      "late_lines": 7487.0,
+      "avg_delay": 0.55,
+      "sales": 4118425.57,
+      "profit": 427455.57,
+      "late_rate_pct": 54.53
+    },
+    "Cardio Equipment": {
+      "order_lines": 12487.0,
+      "late_lines": 6805.0,
+      "avg_delay": 0.55,
+      "sales": 3694843.2,
+      "profit": 383011.1,
+      "late_rate_pct": 54.5
+    },
+    "Men's Footwear": {
+      "order_lines": 22246.0,
+      "late_lines": 12121.0,
+      "avg_delay": 0.56,
+      "sales": 2891757.66,
+      "profit": 311902.82,
+      "late_rate_pct": 54.49
+    }
+  },
+  "by_market": {
+    "Europe": {
+      "order_lines": 50252.0,
+      "late_lines": 27743.0,
+      "avg_delay": 0.57,
+      "sales": 10872396.8,
+      "profit": 1169442.96,
+      "late_rate_pct": 55.21
+    },
+    "Pacific Asia": {
+      "order_lines": 41260.0,
+      "late_lines": 22712.0,
+      "avg_delay": 0.57,
+      "sales": 8273743.74,
+      "profit": 857753.44,
+      "late_rate_pct": 55.05
+    },
+    "USCA": {
+      "order_lines": 25799.0,
+      "late_lines": 14138.0,
+      "avg_delay": 0.57,
+      "sales": 5066528.71,
+      "profit": 564313.78,
+      "late_rate_pct": 54.8
+    },
+    "Africa": {
+      "order_lines": 11614.0,
+      "late_lines": 6340.0,
+      "avg_delay": 0.56,
+      "sales": 2294452.93,
+      "profit": 252071.18,
+      "late_rate_pct": 54.59
+    },
+    "LATAM": {
+      "order_lines": 51594.0,
+      "late_lines": 28044.0,
+      "avg_delay": 0.56,
+      "sales": 10277612.84,
+      "profit": 1123321.61,
+      "late_rate_pct": 54.36
+    }
+  },
+  "by_region": {
+    "Central Africa": {
+      "order_lines": 1677.0,
+      "late_lines": 972.0,
+      "avg_delay": 0.64,
+      "sales": 327263.02,
+      "profit": 33447.27,
+      "late_rate_pct": 57.96
+    },
+    "South Asia": {
+      "order_lines": 7731.0,
+      "late_lines": 4350.0,
+      "avg_delay": 0.6,
+      "sales": 1553680.92,
+      "profit": 165703.9,
+      "late_rate_pct": 56.27
+    },
+    "East Africa": {
+      "order_lines": 1852.0,
+      "late_lines": 1036.0,
+      "avg_delay": 0.57,
+      "sales": 376234.9,
+      "profit": 43167.73,
+      "late_rate_pct": 55.94
+    },
+    "Western Europe": {
+      "order_lines": 27109.0,
+      "late_lines": 15140.0,
+      "avg_delay": 0.6,
+      "sales": 5894380.77,
+      "profit": 625446.08,
+      "late_rate_pct": 55.85
+    },
+    "South of  USA": {
+      "order_lines": 4045.0,
+      "late_lines": 2256.0,
+      "avg_delay": 0.58,
+      "sales": 785783.95,
+      "profit": 88114.88,
+      "late_rate_pct": 55.77
+    },
+    "East of USA": {
+      "order_lines": 6915.0,
+      "late_lines": 3849.0,
+      "avg_delay": 0.58,
+      "sales": 1371111.99,
+      "profit": 156263.3,
+      "late_rate_pct": 55.66
+    },
+    "Eastern Europe": {
+      "order_lines": 3920.0,
+      "late_lines": 2182.0,
+      "avg_delay": 0.58,
+      "sales": 774266.57,
+      "profit": 79717.05,
+      "late_rate_pct": 55.66
+    },
+    "Southeast Asia": {
+      "order_lines": 9539.0,
+      "late_lines": 5297.0,
+      "avg_delay": 0.56,
+      "sales": 1932495.57,
+      "profit": 211342.82,
+      "late_rate_pct": 55.53
+    },
+    "West Asia": {
+      "order_lines": 6009.0,
+      "late_lines": 3322.0,
+      "avg_delay": 0.57,
+      "sales": 1174671.78,
+      "profit": 118815.41,
+      "late_rate_pct": 55.28
+    },
+    "US Center": {
+      "order_lines": 5887.0,
+      "late_lines": 3252.0,
+      "avg_delay": 0.59,
+      "sales": 1151355.77,
+      "profit": 131094.23,
+      "late_rate_pct": 55.24
+    },
+    "Central America": {
+      "order_lines": 28341.0,
+      "late_lines": 15518.0,
+      "avg_delay": 0.56,
+      "sales": 5665712.1,
+      "profit": 616341.57,
+      "late_rate_pct": 54.75
+    },
+    "North Africa": {
+      "order_lines": 3232.0,
+      "late_lines": 1762.0,
+      "avg_delay": 0.55,
+      "sales": 634752.22,
+      "profit": 64599.86,
+      "late_rate_pct": 54.52
+    },
+    "Southern Europe": {
+      "order_lines": 9431.0,
+      "late_lines": 5129.0,
+      "avg_delay": 0.52,
+      "sales": 2047918.82,
+      "profit": 230829.23,
+      "late_rate_pct": 54.38
+    },
+    "Eastern Asia": {
+      "order_lines": 7280.0,
+      "late_lines": 3955.0,
+      "avg_delay": 0.57,
+      "sales": 1486401.34,
+      "profit": 147368.01,
+      "late_rate_pct": 54.33
+    },
+    "South America": {
+      "order_lines": 14935.0,
+      "late_lines": 8111.0,
+      "avg_delay": 0.56,
+      "sales": 2960881.41,
+      "profit": 335154.4,
+      "late_rate_pct": 54.31
+    },
+    "Northern Europe": {
+      "order_lines": 9792.0,
+      "late_lines": 5292.0,
+      "avg_delay": 0.55,
+      "sales": 2155830.65,
+      "profit": 233450.6,
+      "late_rate_pct": 54.04
+    },
+    "Oceania": {
+      "order_lines": 10148.0,
+      "late_lines": 5482.0,
+      "avg_delay": 0.56,
+      "sales": 2016654.2,
+      "profit": 201478.02,
+      "late_rate_pct": 54.02
+    },
+    "West of USA": {
+      "order_lines": 7993.0,
+      "late_lines": 4313.0,
+      "avg_delay": 0.56,
+      "sales": 1571415.96,
+      "profit": 164940.66,
+      "late_rate_pct": 53.96
+    },
+    "Southern Africa": {
+      "order_lines": 1157.0,
+      "late_lines": 617.0,
+      "avg_delay": 0.48,
+      "sales": 228251.59,
+      "profit": 30826.05,
+      "late_rate_pct": 53.33
+    },
+    "Caribbean": {
+      "order_lines": 8318.0,
+      "late_lines": 4415.0,
+      "avg_delay": 0.55,
+      "sales": 1651019.33,
+      "profit": 171825.64,
+      "late_rate_pct": 53.08
+    },
+    "West Africa": {
+      "order_lines": 3696.0,
+      "late_lines": 1953.0,
+      "avg_delay": 0.55,
+      "sales": 727951.19,
+      "profit": 80030.27,
+      "late_rate_pct": 52.84
+    }
+  },
+  "by_segment": {
+    "Home Office": {
+      "order_lines": 32226.0,
+      "late_lines": 17747.0,
+      "avg_delay": 0.58,
+      "sales": 6520538.02,
+      "profit": 690840.34,
+      "late_rate_pct": 55.07
+    },
+    "Consumer": {
+      "order_lines": 93504.0,
+      "late_lines": 51248.0,
+      "avg_delay": 0.56,
+      "sales": 19095790.16,
+      "profit": 2073487.67,
+      "late_rate_pct": 54.81
+    },
+    "Corporate": {
+      "order_lines": 54789.0,
+      "late_lines": 29982.0,
+      "avg_delay": 0.56,
+      "sales": 11168406.84,
+      "profit": 1202574.96,
+      "late_rate_pct": 54.72
+    }
+  },
+  "by_product": {
+    "Under Armour Girls' Toddler Spine Surge Runni": {
+      "order_lines": 10617.0,
+      "late_lines": 5865.0,
+      "avg_delay": 0.58,
+      "sales": 1269082.67,
+      "profit": 126278.51,
+      "late_rate_pct": 55.24
+    },
+    "Perfect Fitness Perfect Rip Deck": {
+      "order_lines": 24515.0,
+      "late_lines": 13473.0,
+      "avg_delay": 0.58,
+      "sales": 4421143.14,
+      "profit": 493828.3,
+      "late_rate_pct": 54.96
+    },
+    "Field & Stream Sportsman 16 Gun Fire Safe": {
+      "order_lines": 17325.0,
+      "late_lines": 9516.0,
+      "avg_delay": 0.56,
+      "sales": 6929653.69,
+      "profit": 756220.77,
+      "late_rate_pct": 54.93
+    },
+    "Pelican Sunstream 100 Kayak": {
+      "order_lines": 15500.0,
+      "late_lines": 8492.0,
+      "avg_delay": 0.57,
+      "sales": 3099845.09,
+      "profit": 324076.37,
+      "late_rate_pct": 54.79
+    },
+    "O'Brien Men's Neoprene Life Vest": {
+      "order_lines": 19298.0,
+      "late_lines": 10565.0,
+      "avg_delay": 0.56,
+      "sales": 2888993.91,
+      "profit": 318451.43,
+      "late_rate_pct": 54.75
+    },
+    "Nike Men's Dri-FIT Victory Golf Polo": {
+      "order_lines": 21035.0,
+      "late_lines": 11476.0,
+      "avg_delay": 0.56,
+      "sales": 3147800.0,
+      "profit": 350421.03,
+      "late_rate_pct": 54.56
+    },
+    "Diamondback Women's Serene Classic Comfort Bi": {
+      "order_lines": 13729.0,
+      "late_lines": 7487.0,
+      "avg_delay": 0.55,
+      "sales": 4118425.57,
+      "profit": 427455.57,
+      "late_rate_pct": 54.53
+    },
+    "Nike Men's CJ Elite 2 TD Football Cleat": {
+      "order_lines": 22246.0,
+      "late_lines": 12121.0,
+      "avg_delay": 0.56,
+      "sales": 2891757.66,
+      "profit": 311902.82,
+      "late_rate_pct": 54.49
+    },
+    "Nike Men's Free 5.0+ Running Shoe": {
+      "order_lines": 12169.0,
+      "late_lines": 6629.0,
+      "avg_delay": 0.55,
+      "sales": 3667633.2,
+      "profit": 379915.82,
+      "late_rate_pct": 54.47
+    }
+  },
+  "by_department": {
+    "Fitness": {
+      "order_lines": 2479.0,
+      "late_lines": 1377.0,
+      "avg_delay": 0.58,
+      "sales": 397050.89,
+      "profit": 46538.06,
+      "late_rate_pct": 55.55
+    },
+    "Outdoors": {
+      "order_lines": 9686.0,
+      "late_lines": 5375.0,
+      "avg_delay": 0.57,
+      "sales": 1253351.45,
+      "profit": 145251.46,
+      "late_rate_pct": 55.49
+    },
+    "Technology": {
+      "order_lines": 1465.0,
+      "late_lines": 806.0,
+      "avg_delay": 0.59,
+      "sales": 1039598.97,
+      "profit": 113170.01,
+      "late_rate_pct": 55.02
+    },
+    "Golf": {
+      "order_lines": 33220.0,
+      "late_lines": 18198.0,
+      "avg_delay": 0.57,
+      "sales": 4609028.24,
+      "profit": 497523.56,
+      "late_rate_pct": 54.78
+    },
+    "Fan Shop": {
+      "order_lines": 66861.0,
+      "late_lines": 36623.0,
+      "avg_delay": 0.56,
+      "sales": 17113870.94,
+      "profit": 1834155.44,
+      "late_rate_pct": 54.77
+    },
+    "Apparel": {
+      "order_lines": 48998.0,
+      "late_lines": 26825.0,
+      "avg_delay": 0.57,
+      "sales": 7976255.34,
+      "profit": 881882.93,
+      "late_rate_pct": 54.75
+    },
+    "Footwear": {
+      "order_lines": 14525.0,
+      "late_lines": 7949.0,
+      "avg_delay": 0.56,
+      "sales": 4006498.77,
+      "profit": 410222.5,
+      "late_rate_pct": 54.73
+    },
+    "Discs Shop": {
+      "order_lines": 2026.0,
+      "late_lines": 1103.0,
+      "avg_delay": 0.55,
+      "sales": 228887.73,
+      "profit": 24193.12,
+      "late_rate_pct": 54.44
+    }
+  },
+  "worst_mode_market": [
+    {
+      "shipping_mode": "First Class",
+      "market": "Africa",
+      "order_lines": 1727,
+      "late_rate_pct": 96.99
+    },
+    {
+      "shipping_mode": "First Class",
+      "market": "Europe",
+      "order_lines": 7892,
+      "late_rate_pct": 95.82
+    },
+    {
+      "shipping_mode": "First Class",
+      "market": "USCA",
+      "order_lines": 4008,
+      "late_rate_pct": 95.16
+    },
+    {
+      "shipping_mode": "First Class",
+      "market": "Pacific Asia",
+      "order_lines": 6301,
+      "late_rate_pct": 95.08
+    },
+    {
+      "shipping_mode": "First Class",
+      "market": "LATAM",
+      "order_lines": 7886,
+      "late_rate_pct": 94.74
+    }
+  ],
+  "best_mode_market": [
+    {
+      "shipping_mode": "Standard Class",
+      "market": "Pacific Asia",
+      "order_lines": 24586,
+      "late_rate_pct": 38.47
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "market": "Africa",
+      "order_lines": 7055,
+      "late_rate_pct": 38.21
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "market": "Europe",
+      "order_lines": 29740,
+      "late_rate_pct": 38.01
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "market": "LATAM",
+      "order_lines": 31119,
+      "late_rate_pct": 37.89
+    },
+    {
+      "shipping_mode": "Standard Class",
+      "market": "USCA",
+      "order_lines": 15252,
+      "late_rate_pct": 37.86
+    }
+  ],
+  "avg_days_by_mode": {
+    "First Class": {
+      "avg_days_real": 2.0,
+      "avg_days_scheduled": 1.0
+    },
+    "Same Day": {
+      "avg_days_real": 0.48,
+      "avg_days_scheduled": 0.0
+    },
+    "Second Class": {
+      "avg_days_real": 3.99,
+      "avg_days_scheduled": 2.0
+    },
+    "Standard Class": {
+      "avg_days_real": 4.0,
+      "avg_days_scheduled": 4.0
+    }
+  },
+  "late_delay_distribution_pct": {
+    "1": 58.56,
+    "2": 27.84,
+    "3": 6.84,
+    "4": 6.77
+  },
+  "monthly": {
+    "2015-01": {
+      "order_lines": 5322,
+      "late_rate_pct": 54.11,
+      "sales": 1051590.08
+    },
+    "2015-02": {
+      "order_lines": 4729,
+      "late_rate_pct": 54.85,
+      "sales": 927009.9
+    },
+    "2015-03": {
+      "order_lines": 5362,
+      "late_rate_pct": 54.76,
+      "sales": 1051253.69
+    },
+    "2015-04": {
+      "order_lines": 5126,
+      "late_rate_pct": 53.84,
+      "sales": 1014463.28
+    },
+    "2015-05": {
+      "order_lines": 5357,
+      "late_rate_pct": 55.09,
+      "sales": 1050478.44
+    },
+    "2015-06": {
+      "order_lines": 5134,
+      "late_rate_pct": 54.11,
+      "sales": 1024006.17
+    },
+    "2015-07": {
+      "order_lines": 5299,
+      "late_rate_pct": 55.46,
+      "sales": 1038081.19
+    },
+    "2015-08": {
+      "order_lines": 5273,
+      "late_rate_pct": 55.68,
+      "sales": 1029494.69
+    },
+    "2015-09": {
+      "order_lines": 5140,
+      "late_rate_pct": 56.69,
+      "sales": 1018338.6
+    },
+    "2015-10": {
+      "order_lines": 5302,
+      "late_rate_pct": 54.81,
+      "sales": 1049154.27
+    },
+    "2015-11": {
+      "order_lines": 5235,
+      "late_rate_pct": 54.27,
+      "sales": 1029120.24
+    },
+    "2015-12": {
+      "order_lines": 5371,
+      "late_rate_pct": 54.68,
+      "sales": 1057840.88
+    },
+    "2016-01": {
+      "order_lines": 5317,
+      "late_rate_pct": 55.58,
+      "sales": 1046308.25
+    },
+    "2016-02": {
+      "order_lines": 4894,
+      "late_rate_pct": 54.15,
+      "sales": 968542.85
+    },
+    "2016-03": {
+      "order_lines": 5210,
+      "late_rate_pct": 55.76,
+      "sales": 1025853.12
+    },
+    "2016-04": {
+      "order_lines": 5097,
+      "late_rate_pct": 55.23,
+      "sales": 1001211.58
+    },
+    "2016-05": {
+      "order_lines": 5302,
+      "late_rate_pct": 55.66,
+      "sales": 1029400.2
+    },
+    "2016-06": {
+      "order_lines": 5054,
+      "late_rate_pct": 56.85,
+      "sales": 1003059.55
+    },
+    "2016-07": {
+      "order_lines": 5305,
+      "late_rate_pct": 51.93,
+      "sales": 1045715.62
+    },
+    "2016-08": {
+      "order_lines": 5334,
+      "late_rate_pct": 55.27,
+      "sales": 1048200.25
+    },
+    "2016-09": {
+      "order_lines": 5160,
+      "late_rate_pct": 54.98,
+      "sales": 1002397.04
+    },
+    "2016-10": {
+      "order_lines": 5398,
+      "late_rate_pct": 54.78,
+      "sales": 1048130.55
+    },
+    "2016-11": {
+      "order_lines": 5210,
+      "late_rate_pct": 54.63,
+      "sales": 1047590.14
+    },
+    "2016-12": {
+      "order_lines": 5269,
+      "late_rate_pct": 56.06,
+      "sales": 1037408.17
+    },
+    "2017-01": {
+      "order_lines": 5217,
+      "late_rate_pct": 53.61,
+      "sales": 1029698.02
+    },
+    "2017-02": {
+      "order_lines": 4906,
+      "late_rate_pct": 54.67,
+      "sales": 992534.9
+    },
+    "2017-03": {
+      "order_lines": 5347,
+      "late_rate_pct": 55.26,
+      "sales": 1048004.78
+    },
+    "2017-04": {
+      "order_lines": 5212,
+      "late_rate_pct": 53.78,
+      "sales": 1038321.62
+    },
+    "2017-05": {
+      "order_lines": 5317,
+      "late_rate_pct": 53.47,
+      "sales": 1105485.32
+    },
+    "2017-06": {
+      "order_lines": 4951,
+      "late_rate_pct": 53.5,
+      "sales": 1032086.49
+    },
+    "2017-07": {
+      "order_lines": 5318,
+      "late_rate_pct": 54.78,
+      "sales": 1104373.36
+    },
+    "2017-08": {
+      "order_lines": 5305,
+      "late_rate_pct": 56.44,
+      "sales": 1109337.17
+    },
+    "2017-09": {
+      "order_lines": 5189,
+      "late_rate_pct": 54.23,
+      "sales": 1143775.11
+    },
+    "2017-10": {
+      "order_lines": 2255,
+      "late_rate_pct": 53.66,
+      "sales": 1073994.17
+    },
+    "2017-11": {
+      "order_lines": 2055,
+      "late_rate_pct": 55.09,
+      "sales": 626914.38
+    },
+    "2017-12": {
+      "order_lines": 2124,
+      "late_rate_pct": 55.18,
+      "sales": 503910.82
+    },
+    "2018-01": {
+      "order_lines": 2123,
+      "late_rate_pct": 56.29,
+      "sales": 331650.12
+    }
+  },
+  "late_rate_by_calendar_month": {
+    "1": 54.66,
+    "2": 54.55,
+    "3": 55.25,
+    "4": 54.28,
+    "5": 54.74,
+    "6": 54.83,
+    "7": 54.06,
+    "8": 55.79,
+    "9": 55.3,
+    "10": 54.6,
+    "11": 54.55,
+    "12": 55.34
+  },
+  "by_discount_band": {
+    "0-5%": {
+      "order_lines": 50142,
+      "avg_profit": 23.94,
+      "loss_pct": 18.63
+    },
+    "5-10%": {
+      "order_lines": 40116,
+      "avg_profit": 23.51,
+      "loss_pct": 18.43
+    },
+    "10-15%": {
+      "order_lines": 30087,
+      "avg_profit": 21.47,
+      "loss_pct": 18.81
+    },
+    "15-20%": {
+      "order_lines": 40116,
+      "avg_profit": 20.14,
+      "loss_pct": 18.88
+    },
+    "20%+": {
+      "order_lines": 20058,
+      "avg_profit": 18.41,
+      "loss_pct": 19.03
+    }
+  }
+}
