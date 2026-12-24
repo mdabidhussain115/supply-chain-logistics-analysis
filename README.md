@@ -36,8 +36,8 @@ problem — or something systemic? And how much revenue is exposed?
 ## Tools
 
 Python (pandas, matplotlib), SQL (standard/MySQL-compatible queries in
-`supply_chain_queries.sql`). Charts are generated in Python; the cleaned
-extract is Power BI/Tableau-ready, but no dashboard claim is made here.
+`supply_chain_queries.sql`), and an interactive Power BI-style dashboard
+(see `power-bi-dashboard.md` for layout, DAX measures and rebuild steps).
 
 ## Approach
 
@@ -98,6 +98,17 @@ extract is Power BI/Tableau-ready, but no dashboard claim is made here.
 5. **Track promise-keeping as a KPI:** weekly late-rate by mode with the
    promised-vs-actual gap — the metric that would have caught this in week 1.
 
+## Power BI dashboard
+
+Interactive dashboard proof on the same 180,519 order lines: Shipping Mode
+and Market slicers, KPI cards (54.83% late, $20.13M sales on late lines),
+late % by mode/market, promised-vs-actual days, delivery-status donut,
+monthly trend and mode × market matrix. Layout, copy-ready DAX measures
+(Late %, Sales on Late Lines, Promise Gap) and Power BI Desktop rebuild
+steps are in [`power-bi-dashboard.md`](power-bi-dashboard.md).
+Honest note: a native `.pbix` is not committed yet; the rebuild steps
+create one from the cleaned extract in ~30 minutes.
+
 ## How to run
 
 ```bash
@@ -148,3 +159,4 @@ measures it, becomes normal. This project is me measuring it."
 - `findings.json` — every computed number
 - `charts/` — 6 PNG charts
 - `project-summary.md` — resume bullets + interview Q&A
+- `power-bi-dashboard.md` — dashboard layout, DAX measures, rebuild steps
